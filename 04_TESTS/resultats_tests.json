@@ -1,0 +1,243 @@
+{
+  "etat": "PASS",
+  "nombre": 45,
+  "reussis": 45,
+  "echoues": 0,
+  "node": "v24.22.3",
+  "html": "06_DEMONSTRATION/FOR_ENGAGEMENT_V006_DEMO_AUTONOME.html",
+  "octets": 875392,
+  "sha256": "7d7f406c7a03858a628ebd44be21720baa1346f49fcb3ee0203ceef91ce052b2",
+  "controles": [
+    {
+      "reference": "INT01",
+      "controle": "Les 18 composants de référence V006 sont conservés sans modification",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "DAT01",
+      "controle": "Le jeu contient 21 unités, 63 métiers et 63 associations exclusivement fictifs",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "DAT02",
+      "controle": "Les identités distribuées sont exactement celles de la démonstration",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "DAT03",
+      "controle": "Les identifiants sont uniques et toutes les relations pointent vers des objets présents",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "DAT04",
+      "controle": "Chaque unité possède ses trois métiers fictifs, sans association avec une autre unité",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "DAT05",
+      "controle": "21 unités sont localisables sur 18 points publics, dont trois regroupements de deux unités",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "DAT06",
+      "controle": "Les 18 départements, deux régions et 19 villes sont conservés",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "DAT07",
+      "controle": "Les trois choix régionaux donnent 21/18, 10/8 et 11/10 unités/points",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "DAT08",
+      "controle": "Recherche sans accents et filtres combinés restent fonctionnels",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "DAT09",
+      "controle": "Le modèle rejette les associations orphelines, les doublons et le mélange réel/fictif",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "NAV01",
+      "controle": "Les 21 fiches affichent trois boutons métiers et les identités fictives correspondantes",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "NAV02",
+      "controle": "Les 63 fiches métiers sont rendues avec retour au propriétaire et sans offres réelles",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "NAV03",
+      "controle": "Le panneau regroupé conserve les deux accès distincts au repère partagé",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "NAV04",
+      "controle": "Deux zones de clic superposées sélectionnent le repère au centre le plus proche",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "NAV05",
+      "controle": "Le survol choisit la bonne infobulle et restaure le titre après sortie",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "NAV06",
+      "controle": "Entrée et Espace ouvrent le marqueur focalisé ; Tab ne déclenche aucune navigation",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "MOD01",
+      "controle": "Les modèles documentaires restent séparés et absents du HTML de démonstration",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "MOD02",
+      "controle": "En fixture documentaire mémoire, les trois emplacements sont accessibles sans associations réelles",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "MOD03",
+      "controle": "Une association validée remplace automatiquement les emplacements provisoires en fixture mémoire",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "MOD04",
+      "controle": "Même fournis par erreur, les modèles documentaires sont ignorés en démonstration",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "ENC01",
+      "controle": "Tous les fichiers texte du kit sont UTF-8 stricts",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "ENC02",
+      "controle": "Les chaînes du jeu complet ne contiennent aucune signature de texte corrompu",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "SRC01",
+      "controle": "Le projet source utilise uniquement des scripts et styles locaux présents dans le kit",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "SRC02",
+      "controle": "Le générateur et les tests dépendent seulement des modules standard Node.js",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "SEC01",
+      "controle": "Aucun chemin absolu de compte utilisateur ni archive historique n’est distribué",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "SEC02",
+      "controle": "Le HTML incorpore exactement les objets fictifs sélectionnés, sans catalogue documentaire",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "PUB01",
+      "controle": "Le jeu fictif fourni est toujours refusé en publication",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "PUB02",
+      "controle": "La sélection de publication exige exactement neuf unités avec tous les visas",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "PUB03",
+      "controle": "La simulation autorisée en mémoire ne conserve que neuf unités et un lien validé",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "PUB04",
+      "controle": "Notes, contenus non sélectionnés et modèles sont physiquement exclus de la simulation",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "PUB05",
+      "controle": "Une image sans autorisation ou sans crédit empêche la publication",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "PUB06",
+      "controle": "Le JSON incorporé neutralise une fermeture de script dans un champ",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "AUT01",
+      "controle": "DEMONSTRATION : script unique, syntaxe valide et empreinte CSP exacte",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "AUT02",
+      "controle": "DEMONSTRATION : médias incorporés conformes aux fichiers du kit",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "AUT03",
+      "controle": "DEMONSTRATION : aucune ressource externe obligatoire et réseau bloqué par CSP",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "AUT04",
+      "controle": "DEMONSTRATION : licences, provenance et liens Internet facultatifs conservés",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "AUT05",
+      "controle": "DEMONSTRATION : poids exact, empreinte et objectif indicatif concordent",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "AUT01",
+      "controle": "FIXTURE_PUBLICATION_MEMOIRE : script unique, syntaxe valide et empreinte CSP exacte",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "AUT02",
+      "controle": "FIXTURE_PUBLICATION_MEMOIRE : médias incorporés conformes aux fichiers du kit",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "AUT03",
+      "controle": "FIXTURE_PUBLICATION_MEMOIRE : aucune ressource externe obligatoire et réseau bloqué par CSP",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "AUT04",
+      "controle": "FIXTURE_PUBLICATION_MEMOIRE : licences, provenance et liens Internet facultatifs conservés",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "AUT05",
+      "controle": "FIXTURE_PUBLICATION_MEMOIRE : poids exact, empreinte et objectif indicatif concordent",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "REP01",
+      "controle": "Deux générations sont strictement identiques et correspondent au HTML livré",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "REP02",
+      "controle": "Le générateur refuse d’écraser une sortie existante",
+      "resultat": "PASS"
+    },
+    {
+      "reference": "INT02",
+      "controle": "Les contrôles ne modifient ni les sources ni les données",
+      "resultat": "PASS"
+    }
+  ],
+  "limites": [
+    "Ces tests Node contrôlent le modèle, le rendu des panneaux et les gestionnaires isolés ; ils ne constituent pas une recette visuelle complète dans un navigateur.",
+    "Le zoom, le déplacement, le survol réel, les petits écrans et le double-clic hors connexion doivent être vérifiés dans le navigateur destinataire.",
+    "La fixture documentaire et les visas simulés sont uniquement en mémoire ; aucune publication n’est produite.",
+    "La comparaison aux identités réelles et l’intégrité des historiques sont contrôlées par l’atelier avant livraison ; ces données internes ne sont pas incluses dans le SDK."
+  ]
+}

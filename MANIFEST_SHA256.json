@@ -1,0 +1,182 @@
+{
+  "algorithme": "SHA-256",
+  "portee": "Tous les fichiers du kit sauf ce manifeste lui-même. Contrôle d’intégrité, pas une signature.",
+  "fichiers": {
+    "01_CODE_SOURCE/site/assets/css/interface.css": {
+      "octets": 13208,
+      "sha256": "06f15e1df73d3cc3475a8ce2c6f1cd4be77030322d0886f26fe5de410f36503b"
+    },
+    "01_CODE_SOURCE/site/assets/css/theme.css": {
+      "octets": 515,
+      "sha256": "05dfd9ca5728b58a297c56c89841117f1bb13b69aaeb22c46db913ac5c3a89c4"
+    },
+    "01_CODE_SOURCE/site/assets/images/favicon.svg": {
+      "octets": 271,
+      "sha256": "055362f4a92763ab35729e13b2680ec55016f8fce959dd23ed679bf74e82c92f"
+    },
+    "01_CODE_SOURCE/site/assets/images/insigne-attente.svg": {
+      "octets": 404,
+      "sha256": "9ff84246aef9162d69544020224ccce9e0f67d974570a9eb23fa4751d25bdd98"
+    },
+    "01_CODE_SOURCE/site/assets/images/insigne-demo.svg": {
+      "octets": 441,
+      "sha256": "58e50335c0692a9143ca5a2ee94302eb8797112223adc78a80a367a5542665da"
+    },
+    "01_CODE_SOURCE/site/assets/images/photo-attente.svg": {
+      "octets": 742,
+      "sha256": "b43a945c927f0d547b00948f6dbf14ce7c119f2b48f283fcdec4da31fb6f4f3f"
+    },
+    "01_CODE_SOURCE/site/assets/images/photo-demo.svg": {
+      "octets": 800,
+      "sha256": "540cb4c93b420bcfce0ea666b872d9e4fdb7ba97248bba2a7498a25e7821d34a"
+    },
+    "01_CODE_SOURCE/site/assets/js/app.js": {
+      "octets": 11641,
+      "sha256": "0c99a670297a2c1df594d4c7654d15ffeb133053aeb3ce77bb007c6595964194"
+    },
+    "01_CODE_SOURCE/site/assets/js/content-model.js": {
+      "octets": 6792,
+      "sha256": "c9a1f2d48cb45ead03c4f17f18b115b7f23de35798b392a4b34a7129eab88dbb"
+    },
+    "01_CODE_SOURCE/site/assets/js/panels.js": {
+      "octets": 12928,
+      "sha256": "b3fdf485a29c58eb8309c2df274fb34b048ca93aa23b5a2420a0dbcbea9f6701"
+    },
+    "01_CODE_SOURCE/site/assets/vendor/leaflet/images/layers-2x.png": {
+      "octets": 1259,
+      "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf"
+    },
+    "01_CODE_SOURCE/site/assets/vendor/leaflet/images/layers.png": {
+      "octets": 696,
+      "sha256": "1dbbe9d028e292f36fcba8f8b3a28d5e8932754fc2215b9ac69e4cdecf5107c6"
+    },
+    "01_CODE_SOURCE/site/assets/vendor/leaflet/images/marker-icon-2x.png": {
+      "octets": 2464,
+      "sha256": "00179c4c1ee830d3a108412ae0d294f55776cfeb085c60129a39aa6fc4ae2528"
+    },
+    "01_CODE_SOURCE/site/assets/vendor/leaflet/images/marker-icon.png": {
+      "octets": 1466,
+      "sha256": "574c3a5cca85f4114085b6841596d62f00d7c892c7b03f28cbfa301deb1dc437"
+    },
+    "01_CODE_SOURCE/site/assets/vendor/leaflet/images/marker-shadow.png": {
+      "octets": 618,
+      "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da"
+    },
+    "01_CODE_SOURCE/site/assets/vendor/leaflet/leaflet.css": {
+      "octets": 14806,
+      "sha256": "a7837102824184820dfa198d1ebcd109ff6d0ff9a2672a074b9a1b4d147d04c6"
+    },
+    "01_CODE_SOURCE/site/assets/vendor/leaflet/leaflet.js": {
+      "octets": 147552,
+      "sha256": "db49d009c841f5ca34a888c96511ae936fd9f5533e90d8b2c4d57596f4e5641a"
+    },
+    "01_CODE_SOURCE/site/assets/vendor/leaflet/LICENSE.txt": {
+      "octets": 1395,
+      "sha256": "53e8dc25862014e4324741ca18fbe3611e11d42ef69f59f86ea8c5389647d4cb"
+    },
+    "01_CODE_SOURCE/site/demo.html": {
+      "octets": 4051,
+      "sha256": "8dc58ad093145bddbbc02967ab5283ca79ab2b6ee101c58e2f17e3b390ef3575"
+    },
+    "01_CODE_SOURCE/site/index.html": {
+      "octets": 2069,
+      "sha256": "004791812f83e493ce946b0d6f5c1cc966fd1973a8af303018de4521925015ce"
+    },
+    "01_CODE_SOURCE/site/informations.html": {
+      "octets": 4712,
+      "sha256": "039ecc922e4bd540f1e27e8add20685ae8d7592e988df2a2528dff45f5c8b41f"
+    },
+    "02_DONNEES_DEMONSTRATION/config.js": {
+      "octets": 710,
+      "sha256": "1199336e09783c3723344a56b380dae30186f8746d2b1f3406f1b883e4a0c768"
+    },
+    "02_DONNEES_DEMONSTRATION/geographie.js": {
+      "octets": 2914913,
+      "sha256": "21891e958a91207de9b26c8656cdd4244504db60cf9bcd90da0b55dee619afd8"
+    },
+    "02_DONNEES_DEMONSTRATION/metiers.js": {
+      "octets": 40279,
+      "sha256": "7434e3964e0c7c06aa3bbc4d433abcb823660149ea30188b53c87f90bf0186c9"
+    },
+    "02_DONNEES_DEMONSTRATION/MODELE.md": {
+      "octets": 3769,
+      "sha256": "fba82a9fa21b55dd82329cbdee84f272379d18558604f21ecf03c009fcfc33d4"
+    },
+    "02_DONNEES_DEMONSTRATION/postes.js": {
+      "octets": 17031,
+      "sha256": "cdfb7ac2658fc350e84dd29a552c032903decdbbce215fa559df60d73e6fcdec"
+    },
+    "02_DONNEES_DEMONSTRATION/presentation.js": {
+      "octets": 1396,
+      "sha256": "b9f1aeb739a3ae6ca010772b46ece04dee41f32b2464a69525ef54c333e687db"
+    },
+    "02_DONNEES_DEMONSTRATION/regiments.js": {
+      "octets": 14510,
+      "sha256": "245faab1817da23ad91254b55b0a3747540ff6cc378e5dedfa8f7dfd1ea1a640"
+    },
+    "03_GENERATEUR/exporter_geographie_pyqgis.py": {
+      "octets": 13458,
+      "sha256": "acb80cc9c61239971ddf99f47b7b8482521711e61679e5aa94a333fab8a1a59b"
+    },
+    "03_GENERATEUR/generer_autonome.cjs": {
+      "octets": 20471,
+      "sha256": "1c151335c70b249dee2d4af09ce6f9d447dc32d6861f246f687ff454d62c35a5"
+    },
+    "03_GENERATEUR/verifier_encodage_geographie.py": {
+      "octets": 6472,
+      "sha256": "ea057ba6fb812228433541575da8e0f900f841f96d8d547312b8d0e106a8ab71"
+    },
+    "04_TESTS/recette_navigateur.json": {
+      "octets": 12279,
+      "sha256": "1571dc49cae7b43f6e9ad15f9884151071e4beb51d6a60bfcc3298484de6370b"
+    },
+    "04_TESTS/reference_v006_sha256.json": {
+      "octets": 2457,
+      "sha256": "d9b108fc24af10537e3a18985ed542c2c46057e196fae39169f356e8271a7585"
+    },
+    "04_TESTS/resultats_tests.json": {
+      "octets": 8419,
+      "sha256": "940d0370e245ec703018e0519360b096ec369af867d5bbd00cefe90132c46d3c"
+    },
+    "04_TESTS/tester_sdk.cjs": {
+      "octets": 25766,
+      "sha256": "a396f1e4fdfe10725d04cabb818a52020eba627b789d7de14570954081b9ad54"
+    },
+    "05_DOCUMENTATION/captures/01_demo_autonome.jpg": {
+      "octets": 93573,
+      "sha256": "b0e9688cfa678d70ec0b9e257945116f8d3cbc003eff5382d29ad27d42561f09"
+    },
+    "05_DOCUMENTATION/captures/02_fiche_demo.jpg": {
+      "octets": 93269,
+      "sha256": "7af8a15249b02308cb4c2d5b838b6e55385e3c65eeb2c4138fdff01d2ce194fe"
+    },
+    "05_DOCUMENTATION/GEOGRAPHIE.md": {
+      "octets": 10308,
+      "sha256": "4198c769f954cebc5905fba84648784624c9051d762733af9d54ceca731adc0e"
+    },
+    "05_DOCUMENTATION/RAPPORT_RECETTE.md": {
+      "octets": 6113,
+      "sha256": "18374b5042fdf780610cfb75266707f4392912be3bc0176b4d3202c75badf1a5"
+    },
+    "05_DOCUMENTATION/README.md": {
+      "octets": 14189,
+      "sha256": "ea6bf9a8c9808d28a3b42e44afd14566ebdd7ba74d986a6ec401a7458556c105"
+    },
+    "05_DOCUMENTATION/SOURCES_ET_DROITS.md": {
+      "octets": 2230,
+      "sha256": "1950475566a95dcc239dd7aab3495a794c731004eefc270c624992e699451c9b"
+    },
+    "06_DEMONSTRATION/FOR_ENGAGEMENT_V006_DEMO_AUTONOME.html": {
+      "octets": 875392,
+      "sha256": "7d7f406c7a03858a628ebd44be21720baa1346f49fcb3ee0203ceef91ce052b2"
+    },
+    "06_DEMONSTRATION/FOR_ENGAGEMENT_V006_DEMO_AUTONOME.html.controle.json": {
+      "octets": 7141,
+      "sha256": "11497b1522d8239ab7f5db96e4856547ab4bc7df5c801ab83df8e750b5b6e7ca"
+    },
+    "README.md": {
+      "octets": 1910,
+      "sha256": "60200944b13f1bd2882e30a118cdf9d701bca5288581bdece8947ae324badc8c"
+    }
+  }
+}

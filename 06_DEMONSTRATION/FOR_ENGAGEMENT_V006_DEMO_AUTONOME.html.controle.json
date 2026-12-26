@@ -1,0 +1,191 @@
+{
+  "version": "SDK-V006",
+  "mode": "demo",
+  "octets": 875392,
+  "Mo_decimaux": 0.88,
+  "objectif_10_Mo": true,
+  "sha256": "7d7f406c7a03858a628ebd44be21720baa1346f49fcb3ee0203ceef91ce052b2",
+  "unites": 21,
+  "metiers": 63,
+  "associations": 63,
+  "departements": 18,
+  "communes_utiles": 18,
+  "ressources": [
+    {
+      "nom": "assets/images/insigne-attente.svg",
+      "mime": "image/svg+xml",
+      "octets": 404,
+      "sha256": "9ff84246aef9162d69544020224ccce9e0f67d974570a9eb23fa4751d25bdd98"
+    },
+    {
+      "nom": "assets/images/insigne-demo.svg",
+      "mime": "image/svg+xml",
+      "octets": 441,
+      "sha256": "58e50335c0692a9143ca5a2ee94302eb8797112223adc78a80a367a5542665da"
+    },
+    {
+      "nom": "assets/images/photo-attente.svg",
+      "mime": "image/svg+xml",
+      "octets": 742,
+      "sha256": "b43a945c927f0d547b00948f6dbf14ce7c119f2b48f283fcdec4da31fb6f4f3f"
+    },
+    {
+      "nom": "assets/images/photo-demo.svg",
+      "mime": "image/svg+xml",
+      "octets": 800,
+      "sha256": "540cb4c93b420bcfce0ea666b872d9e4fdb7ba97248bba2a7498a25e7821d34a"
+    },
+    {
+      "nom": "assets/vendor/leaflet/images/layers.png",
+      "mime": "image/png",
+      "octets": 696,
+      "sha256": "1dbbe9d028e292f36fcba8f8b3a28d5e8932754fc2215b9ac69e4cdecf5107c6"
+    },
+    {
+      "nom": "assets/vendor/leaflet/images/layers-2x.png",
+      "mime": "image/png",
+      "octets": 1259,
+      "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf"
+    },
+    {
+      "nom": "assets/vendor/leaflet/images/marker-icon.png",
+      "mime": "image/png",
+      "octets": 1466,
+      "sha256": "574c3a5cca85f4114085b6841596d62f00d7c892c7b03f28cbfa301deb1dc437"
+    },
+    {
+      "nom": "assets/images/favicon.svg",
+      "mime": "image/svg+xml",
+      "octets": 271,
+      "sha256": "055362f4a92763ab35729e13b2680ec55016f8fce959dd23ed679bf74e82c92f"
+    }
+  ],
+  "sources": {
+    "assets/js/content-model.js": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/js/content-model.js",
+      "octets": 6792,
+      "sha256": "c9a1f2d48cb45ead03c4f17f18b115b7f23de35798b392a4b34a7129eab88dbb"
+    },
+    "data/demo/config.js": {
+      "chemin_kit": "02_DONNEES_DEMONSTRATION/config.js",
+      "octets": 710,
+      "sha256": "1199336e09783c3723344a56b380dae30186f8746d2b1f3406f1b883e4a0c768"
+    },
+    "data/demo/regiments.js": {
+      "chemin_kit": "02_DONNEES_DEMONSTRATION/regiments.js",
+      "octets": 14510,
+      "sha256": "245faab1817da23ad91254b55b0a3747540ff6cc378e5dedfa8f7dfd1ea1a640"
+    },
+    "data/demo/metiers.js": {
+      "chemin_kit": "02_DONNEES_DEMONSTRATION/metiers.js",
+      "octets": 40279,
+      "sha256": "7434e3964e0c7c06aa3bbc4d433abcb823660149ea30188b53c87f90bf0186c9"
+    },
+    "data/demo/postes.js": {
+      "chemin_kit": "02_DONNEES_DEMONSTRATION/postes.js",
+      "octets": 17031,
+      "sha256": "cdfb7ac2658fc350e84dd29a552c032903decdbbce215fa559df60d73e6fcdec"
+    },
+    "data/geographie.js": {
+      "chemin_kit": "02_DONNEES_DEMONSTRATION/geographie.js",
+      "octets": 2914913,
+      "sha256": "21891e958a91207de9b26c8656cdd4244504db60cf9bcd90da0b55dee619afd8"
+    },
+    "assets/images/insigne-attente.svg": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/images/insigne-attente.svg",
+      "octets": 404,
+      "sha256": "9ff84246aef9162d69544020224ccce9e0f67d974570a9eb23fa4751d25bdd98"
+    },
+    "assets/images/insigne-demo.svg": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/images/insigne-demo.svg",
+      "octets": 441,
+      "sha256": "58e50335c0692a9143ca5a2ee94302eb8797112223adc78a80a367a5542665da"
+    },
+    "assets/images/photo-attente.svg": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/images/photo-attente.svg",
+      "octets": 742,
+      "sha256": "b43a945c927f0d547b00948f6dbf14ce7c119f2b48f283fcdec4da31fb6f4f3f"
+    },
+    "assets/images/photo-demo.svg": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/images/photo-demo.svg",
+      "octets": 800,
+      "sha256": "540cb4c93b420bcfce0ea666b872d9e4fdb7ba97248bba2a7498a25e7821d34a"
+    },
+    "demo.html": {
+      "chemin_kit": "01_CODE_SOURCE/site/demo.html",
+      "octets": 4051,
+      "sha256": "8dc58ad093145bddbbc02967ab5283ca79ab2b6ee101c58e2f17e3b390ef3575"
+    },
+    "assets/vendor/leaflet/leaflet.css": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/vendor/leaflet/leaflet.css",
+      "octets": 14806,
+      "sha256": "a7837102824184820dfa198d1ebcd109ff6d0ff9a2672a074b9a1b4d147d04c6"
+    },
+    "assets/vendor/leaflet/images/layers.png": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/vendor/leaflet/images/layers.png",
+      "octets": 696,
+      "sha256": "1dbbe9d028e292f36fcba8f8b3a28d5e8932754fc2215b9ac69e4cdecf5107c6"
+    },
+    "assets/vendor/leaflet/images/layers-2x.png": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/vendor/leaflet/images/layers-2x.png",
+      "octets": 1259,
+      "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf"
+    },
+    "assets/vendor/leaflet/images/marker-icon.png": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/vendor/leaflet/images/marker-icon.png",
+      "octets": 1466,
+      "sha256": "574c3a5cca85f4114085b6841596d62f00d7c892c7b03f28cbfa301deb1dc437"
+    },
+    "assets/css/theme.css": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/css/theme.css",
+      "octets": 515,
+      "sha256": "05dfd9ca5728b58a297c56c89841117f1bb13b69aaeb22c46db913ac5c3a89c4"
+    },
+    "assets/css/interface.css": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/css/interface.css",
+      "octets": 13208,
+      "sha256": "06f15e1df73d3cc3475a8ce2c6f1cd4be77030322d0886f26fe5de410f36503b"
+    },
+    "assets/images/favicon.svg": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/images/favicon.svg",
+      "octets": 271,
+      "sha256": "055362f4a92763ab35729e13b2680ec55016f8fce959dd23ed679bf74e82c92f"
+    },
+    "assets/js/panels.js": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/js/panels.js",
+      "octets": 12928,
+      "sha256": "b3fdf485a29c58eb8309c2df274fb34b048ca93aa23b5a2420a0dbcbea9f6701"
+    },
+    "assets/vendor/leaflet/LICENSE.txt": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/vendor/leaflet/LICENSE.txt",
+      "octets": 1395,
+      "sha256": "53e8dc25862014e4324741ca18fbe3611e11d42ef69f59f86ea8c5389647d4cb"
+    },
+    "assets/vendor/leaflet/leaflet.js": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/vendor/leaflet/leaflet.js",
+      "octets": 147552,
+      "sha256": "db49d009c841f5ca34a888c96511ae936fd9f5533e90d8b2c4d57596f4e5641a"
+    },
+    "assets/js/app.js": {
+      "chemin_kit": "01_CODE_SOURCE/site/assets/js/app.js",
+      "octets": 11641,
+      "sha256": "0c99a670297a2c1df594d4c7654d15ffeb133053aeb3ce77bb007c6595964194"
+    }
+  },
+  "politique_reseau": "connect-src 'none'; aucune ressource externe autorisée ; liens Internet facultatifs",
+  "publication": false,
+  "scenario_volumetrique": false,
+  "exemples_presentation": 0,
+  "ressources_brutes_octets": 6079,
+  "medias_base64_octets": 8312,
+  "par_type": {
+    "image/svg+xml": {
+      "nombre": 5,
+      "octets": 2658
+    },
+    "image/png": {
+      "nombre": 3,
+      "octets": 3421
+    }
+  }
+}
