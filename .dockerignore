@@ -1,0 +1,12 @@
+# Liste blanche : seuls les fichiers utiles à la compilation entrent dans l'image.
+*
+!data
+!public
+!src
+!vite
+!docker/nginx.conf
+!index.html
+!package.json
+!package-lock.json
+!tsconfig*.json
+!vite.config.ts

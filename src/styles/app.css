@@ -1,0 +1,99 @@
+/* Compléments techniques propres à l'application React.
+   La charte graphique est dans theme.css et interface.css, repris sans modification
+   de la version V006. Ne placer ici ni couleur, ni police, ni style de composant. */
+
+/* Le conteneur React s'efface : l'en-tête, le bandeau et l'espace de travail restent
+   les enfants directs de <body> dans la mise en page de la charte. */
+#root {
+  display: contents;
+}
+
+/* Le texte des licences revient à la ligne, comme dans la version autonome V006. */
+.doc pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Téléphone tenu à l'horizontale : sans cet ajustement, l'en-tête et le titre ne
+   laissent qu'une carte de 64 px de large. Les dimensions reprennent celles que la
+   charte prévoit déjà pour les petits écrans ; le titre passe à gauche de la carte. */
+@media (min-width: 761px) and (max-height: 500px) {
+  .header {
+    height: 56px;
+    padding: 0 18px;
+  }
+  .brand {
+    font-size: 12px;
+    gap: 9px;
+    letter-spacing: 0.5px;
+  }
+  .brand strong {
+    font-size: 14px;
+  }
+  .brand-mark {
+    height: 39px;
+    width: 39px;
+    font-size: 21px;
+  }
+  .header-purpose {
+    font-size: 12px;
+  }
+  .prototype {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+  .demo-strip {
+    padding: 5px 14px;
+    font-size: 11px;
+  }
+  .map-heading {
+    top: 14px;
+    left: 18px;
+    right: auto;
+    width: 165px;
+  }
+  .map-heading .eyebrow {
+    font-size: 9px;
+    letter-spacing: 0.5px;
+    line-height: 1.5;
+    margin-bottom: 6px;
+  }
+  .map-heading h1 {
+    font-size: 22px;
+    letter-spacing: -0.6px;
+  }
+  .map-hint {
+    display: none;
+  }
+  .map-tools {
+    top: 14px;
+    right: 12px;
+  }
+  .map-tools .home-button {
+    font-size: 10px;
+  }
+  .map-legend {
+    left: 18px;
+    bottom: 28px;
+    width: 165px;
+    right: auto;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 4px;
+    font-size: 10px;
+  }
+  .map-source {
+    left: 18px;
+    bottom: 8px;
+    font-size: 9px;
+  }
+  .leaflet-bottom.leaflet-right {
+    bottom: 4px;
+  }
+  .panel-inner {
+    padding: 18px 22px;
+  }
+  .detail-top {
+    padding: 6px 22px;
+  }
+}

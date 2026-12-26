@@ -1,0 +1,20 @@
+{
+  "description": "Empreintes SHA-256 du kit V006. Données : JSON compact ; styles et images : fins de ligne normalisées en LF.",
+  "donnees": {
+    "config": "1c9a609852961a4f9e9030cb19a54bfe1865827598c9231cd8fe86d8a1aed09d",
+    "geographie": "59dea69d544e1175e7902d156d2e77acd32d904f230d6eadd4aa486f95778000",
+    "regiments": "fefc78b977fd7f28fa57a8a817f582700fe36a6734ee87c9be2d9cfbe5c0307e",
+    "metiers": "476be7ba61ff09f995ffbffbd6cd526f6127bdaba13fc75fd2db2ffe212a18ea",
+    "postes": "11c37f0809f3556185580b57a48934d5a6b9c2fa43bd60ce7d6716f594954581",
+    "presentation": "ba41a2b369a519de271761f4c18372a57095b50f35feea3fc80764cc7952b6b2"
+  },
+  "charte": {
+    "src/styles/theme.css": "05dfd9ca5728b58a297c56c89841117f1bb13b69aaeb22c46db913ac5c3a89c4",
+    "src/styles/interface.css": "f8ab3bf029074d1de0dfb4a6acd5cfb3be0b8370bc6061810e79969554a3b9f5",
+    "src/assets/images/insigne-attente.svg": "9ff84246aef9162d69544020224ccce9e0f67d974570a9eb23fa4751d25bdd98",
+    "src/assets/images/insigne-demo.svg": "58e50335c0692a9143ca5a2ee94302eb8797112223adc78a80a367a5542665da",
+    "src/assets/images/photo-attente.svg": "b43a945c927f0d547b00948f6dbf14ce7c119f2b48f283fcdec4da31fb6f4f3f",
+    "src/assets/images/photo-demo.svg": "540cb4c93b420bcfce0ea666b872d9e4fdb7ba97248bba2a7498a25e7821d34a",
+    "public/favicon.svg": "055362f4a92763ab35729e13b2680ec55016f8fce959dd23ed679bf74e82c92f"
+  }
+}
