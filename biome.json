@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "files": {
+    "includes": [
+      "**",
+      "!dist",
+      "!data/geographie.json",
+      "!e2e/reference",
+      "!playwright-report",
+      "!test-results",
+      "!src/styles/theme.css",
+      "!src/styles/interface.css",
+      "!src/assets",
+      "!public"
+    ]
+  },
+  "formatter": { "indentStyle": "space", "indentWidth": 2, "lineWidth": 100 },
+  "javascript": { "formatter": { "quoteStyle": "single" } },
+  "linter": {
+    "domains": { "react": "recommended", "project": "none" }
+  }
+}

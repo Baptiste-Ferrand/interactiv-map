@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# Le script de la référence est contrôlé par empreinte (CSP) : ne jamais le convertir.
+e2e/reference/*.html -text linguist-generated
+data/geographie.json linguist-generated
+*.png binary
+*.jpg binary
+*.pdf binary
